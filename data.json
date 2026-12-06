@@ -1,11 +1,10 @@
 {
   "users": [
     {
-      "id": "id-mvnzov0f-zu91xz",
+      "id": "id-mvnyfmb5-ksncw3",
       "name": "棕熊",
       "emoji": "🐻",
       "color": "#fbbf24",
-      "avatarImg": "avatars/bubu.png",
       "records": [
         {
           "id": "id-mvnzsfr6-x5u0n8",
@@ -66,15 +65,20 @@
           "ts": 1796292341068,
           "points": 1,
           "reason": "薯片一次猜到"
+        },
+        {
+          "id": "id-mxblzt06-udghmb",
+          "ts": 1796547497622,
+          "points": -1,
+          "reason": "臭账号"
         }
       ]
     },
     {
       "id": "id-mvnzov0f-tldjb0",
       "name": "白熊",
-      "emoji": "🐻‍❄️",
+      "emoji": "🐻",
       "color": "#60a5fa",
-      "avatarImg": "avatars/baixiong.png",
       "records": [
         {
           "id": "id-mvny5nla-8osyli",
