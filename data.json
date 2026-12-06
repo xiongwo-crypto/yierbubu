@@ -1,11 +1,10 @@
 {
   "users": [
     {
-      "id": "id-mvnzov0f-zu91xz",
+      "id": "id-mvnyfmb5-ksncw3",
       "name": "棕熊",
       "emoji": "🐻",
       "color": "#fbbf24",
-      "avatarImg": "avatars/bubu.png",
       "records": [
         {
           "id": "id-mvnzsfr6-x5u0n8",
@@ -84,9 +83,8 @@
     {
       "id": "id-mvnzov0f-tldjb0",
       "name": "白熊",
-      "emoji": "🐻‍❄️",
+      "emoji": "🐻",
       "color": "#60a5fa",
-      "avatarImg": "avatars/baixiong.png",
       "records": [
         {
           "id": "id-mvny5nla-8osyli",
@@ -236,6 +234,12 @@
           "id": "id-mx6222vz-1i6j16",
           "ts": 1796211680543,
           "points": 0.2,
+          "reason": "洗衣服"
+        },
+        {
+          "id": "id-mxbzj0vz-2wqhqh",
+          "ts": 1796570229311,
+          "points": 0.6,
           "reason": "洗衣服"
         }
       ]
