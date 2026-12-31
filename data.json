@@ -1,10 +1,11 @@
 {
   "users": [
     {
-      "id": "id-mvnyfmb5-ksncw3",
+      "id": "id-mvnzov0f-zu91xz",
       "name": "棕熊",
       "emoji": "🐻",
       "color": "#fbbf24",
+      "avatarImg": "avatars/bubu.png",
       "records": [
         {
           "id": "id-mvnzsfr6-x5u0n8",
@@ -85,24 +86,25 @@
           "reason": "母熊天天穿楠熊的熊衣服"
         },
         {
-          "id": "id-mxu39nnr-icypni",
-          "ts": 1797664901895,
-          "points": 0.5,
-          "reason": "购买卤牛腱卤料"
-        },
-        {
           "id": "id-my5nhoro-vc8p6x",
           "ts": 1798363996836,
           "points": 2,
           "reason": "转米"
+        },
+        {
+          "id": "id-mxu39nnr-icypni",
+          "ts": 1797664901895,
+          "points": 0.5,
+          "reason": "购买卤牛腱卤料"
         }
       ]
     },
     {
       "id": "id-mvnzov0f-tldjb0",
       "name": "白熊",
-      "emoji": "🐻",
+      "emoji": "🐻‍❄️",
       "color": "#60a5fa",
+      "avatarImg": "avatars/baixiong.png",
       "records": [
         {
           "id": "id-mvny5nla-8osyli",
